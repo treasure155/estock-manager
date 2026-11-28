@@ -1,0 +1,2 @@
+# estock-manager
+estock-manager
